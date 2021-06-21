@@ -65,7 +65,7 @@ In pgzhelper, **rect** refers to **Axis Aligned Bounding Box (AABB)** rectangles
 
 AABB rectangle collisions are fast to calculate, making them good choices for representing players, enemies, and items.
 
-AABB rectangles can be rotated 90 degrees by swapping the width and the height, but be careful with this, as it can often cause the character to be stuck on walls. It's often best to never rotate an AABB rectangle. If you need to rotate the rectangle to any other angles other than 90 degrees, use an OBB rectangle instead.
+AABB rectangles can be rotated 90 degrees by swapping the width and the height, but be careful with this, as it can often cause the character to be stuck on walls. It's often best to never rotate an AABB rectangle. If you must rotate the rectangle to any angles other than 90 degrees, use an OBB rectangle instead.
 
 ## OBB
 In pgzhelper, **obb** refers to **Oriented Bounding Box (OBB)** rectangles. These are rectangles that can be rotated to any angles. There are currently no functions to check for collision between an obb and another obb.
