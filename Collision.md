@@ -49,6 +49,8 @@ Lines are a little special; they provide additional functions to detect the near
 * line_rect_dist() : Returns the distance between the first point in the line and the nearest collision point.
 * line_rect_dist_squared() : Same as line_rect_dist(), but returns the square of the distance rather than the actual distance.
 
+Note that all distances are relative to the **first** point provided to the function. While the _XY and _dist functions can be used to detect collision (...they return **(None, None)** or **None** if there are no collisions), they are slower than the normal collision detection function (...without the _XY or _dist at the end).
+
 Lines can be used to represent the path of a fast moving object such as a bullet. This lets us accurately detect collision regardless of the size of the target or the speed of the bullet. However, if there are multiple collisions (eg. bullet path collides with a shield and a player), you may need to perform additional steps to see which collision occurs first (eg. if the bullet collision with the shield is nearer, then the player is safe, else the player is hurt).
 
 If you just need to find which is the nearest collision, use **_dist_squared()** as this is faster than using **_dist()**. Only use **_dist()** if you need the actual distance.
