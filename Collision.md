@@ -31,7 +31,7 @@ The following shapes are available:
 
 There are functions available to detect collision between most of these shapes. Exceptions are listed in the section for each shape below.
 
-Some collision detection functions comes with an additional plural form. For example, **circle_points** as opposed to the singular form **circle_point** (...no "s" at the end). The plural forms take a list of the second shape as input and returns the index of the first shape to collide (...or -1 if none of them collides), and are faster than iterating through using the singular form. Note that the first shape to collide isn't necessarily the nearest.
+Some collision detection functions comes with an additional plural form. For example, **circle_points** as opposed to the singular form **circle_point** (...no "s" at the end). The plural forms take a list of the second shape as input and returns the index of the first shape that collides (...or -1 if none of them collides), and are faster than iterating through using the singular form. Note that the first shape to collide isn't necessarily the nearest.
 
 ### Points
 Points collision are the fastest to calculate, but note that there are no functions to detect collision between a point and another point, or a point and a line.
