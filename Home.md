@@ -8,7 +8,7 @@ This module capabilities provides the following capabilities...
         * Movements: move_forward, point_towards
         * Animation: images, animate, fps
         * Image: scale, flip_x, flip_y
-* [Collision detection](https://github.com/QuirkyCort/pgzhelper/wiki/collision
+* [Collision detection](https://github.com/QuirkyCort/pgzhelper/wiki/collision)
     * Detect collision between points, lines, circles, rect (AABB), rect (OBB)
     * Examples:
         * Collide.circle_line() : Check if a circle is colliding with a line
