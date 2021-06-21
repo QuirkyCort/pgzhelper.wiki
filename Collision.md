@@ -13,6 +13,7 @@ circle_radius = 50
 
 point_x = 320
 point_y = 180
+
 if Collide.circle_point(circle_x, circle_y, circle_radius, point_x, point_y):
     print('Collide with point')
 else:
