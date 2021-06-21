@@ -43,7 +43,7 @@ If the point is fast moving (eg. moving 40 steps at a time) and the target is sm
 2. Use a line to represent the path of the point.
 
 ### Lines
-Lines are a little special, in that they provide some additional functions to detect the nearest point of collision and the distance to this point. Examples:
+Lines are a little special; they provide additional functions to detect the nearest point of collision and the distance to this point. Examples:
 
 * line_circle_XY() : Returns the XY coordinate of the nearest collision point.
 * line_rect_dist() : Returns the distance between the first point in the line and the nearest collision point.
