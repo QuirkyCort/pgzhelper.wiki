@@ -22,8 +22,8 @@ else:
 ## Available Shapes
 
 The following shapes are available:
-* Points
-* Lines
+* Point
+* Line
 * Circle
 * Rect (...these are AABB)
 * OBB (...these are OBB rectangles)
