@@ -60,14 +60,14 @@ Circle are often good for representing players, enemies, and items. Even if the 
 
 Circle collisions are fast to calculate, and the fact that circles are not affected by rotation makes them immune to certain problems faced by other shapes.
 
-## Rect (AABB)
+### Rect (AABB)
 In pgzhelper, **rect** refers to **Axis Aligned Bounding Box (AABB)** rectangles. This means that the top and bottom are always parallel to the X-axis and the left and right edges parallel to the Y-axis.
 
 AABB rectangle collisions are fast to calculate, making them good choices for representing players, enemies, and items.
 
 AABB rectangles can be rotated 90 degrees by swapping the width and the height, but be careful with this, as it can often cause the character to be stuck on walls. It's often best to never rotate an AABB rectangle. If you must rotate the rectangle to any angles other than 90 degrees, use an OBB rectangle instead.
 
-## OBB
+### OBB
 In pgzhelper, **obb** refers to **Oriented Bounding Box (OBB)** rectangles. These are rectangles that can be rotated to any angles. There are currently no functions to check for collision between an obb and another obb.
 
 OBB collisions are the slowest to calculate, and they should be avoided if possible. That said, the performance is usually acceptable if you only have a hundred or so collisions to check for each update().
